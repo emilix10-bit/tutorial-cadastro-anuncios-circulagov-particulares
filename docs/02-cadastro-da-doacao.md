@@ -11,7 +11,7 @@
 
 # CADASTRO DA DOAÇÃO
 
-## ETAPA 2 - Cadastro da doação:
+## ETAPA 2 - Cadastro da doação
 
 **Passo 8:** Preencha os dados da doação. Especifique o bem ou serviço que deseja doar, o tipo de material e a categoria de material ou serviço.
 
