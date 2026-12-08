@@ -26,7 +26,7 @@
 
 ![Figura 13 - Menu Autorizar Publicação](Imagens/Figura13.bmp)
 
-## ETAPA 4 - Visualização dos interessados:
+## ETAPA 4 - Visualização dos interessados
 
 **Passo 17:** Acesse o menu “Anúncios” para verificar quantos órgãos ou entidades manifestaram interesse na doação.
 
@@ -40,7 +40,7 @@
 
 Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
 
-## ETAPA 5 - Escolha do donatário:
+## ETAPA 5 - Escolha do donatário
 
 **Passo 20:** Se houver mais de um interessado, decida quem vai receber a doação. Nesta etapa você pode:
 
