@@ -50,7 +50,7 @@ Para cadastrar um anúncio no CirculaGov, pessoas físicas ou representantes de 
 <br>
 # CADASTRO DA DOAÇÃO
 
-## ETAPA 2 - Cadastro da doação:
+## ETAPA 2 - Cadastro da doação
 
 **Passo 8:** Preencha os dados da doação. Especifique o bem ou serviço que deseja doar, o tipo de material e a categoria de material ou serviço.
 
@@ -59,7 +59,7 @@ Para cadastrar um anúncio no CirculaGov, pessoas físicas ou representantes de 
 **Passo 9:** Ainda na tela de identificação da doação, informe o valor de mercado do bem ou serviço, a data-limite para a manifestação de interesse e os dados de contato do responsável pela doação. Informe também se a doação possui ônus ou encargos para o donatário (quem vai receber a doação). Caso a doação se destine a um órgão específico, marque “Sim” na opção “Possui Donatário”.
 
 !!! warning "Atenção"
-    **Atenção:** essa informação sobre o destinatário específico é muito importante!
+    Essa informação sobre o donatário específico é muito importante!
 
 ![Figura 7 - Tela de cadastro do responsável pela doação](Imagens/Figura07.bmp)
 
@@ -88,7 +88,7 @@ Para cada anúncio você pode incluir:
 
 # AUTORIZAÇÃO E ESCOLHA DO DONATÁRIO
 
-## ETAPA 3 - Autorização da publicação:
+## ETAPA 3 - Autorização da publicação
 
 **Passo 14:** Se houver um donatário específico, ou seja, se for apontado um órgão ou entidade específico para receber a doação, um representante deverá autorizar a publicação do anúncio. Caso contrário, a autorização deve ser feita pela Secretaria de Gestão e Inovação (Seges) do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).
 
@@ -97,13 +97,13 @@ Para cada anúncio você pode incluir:
 **Passo 15:** Assim que autorizarem a publicação, o anúncio ficará disponível para que órgãos ou entidades registrem interesse no bem ou serviço anunciado.
 
 !!! warning "Atenção"
-    **Atenção:** qualquer órgão ou entidade pode manifestar interesse em receber um bem ou serviço, não apenas aquele que foi indicado como donatário. Depois, cabe ao doador decidir a quem doar.
+    Qualquer órgão ou entidade pode manifestar interesse em receber um bem ou serviço, não apenas aquele que foi indicado como donatário. Depois, cabe ao doador decidir a quem doar.
 
 **Passo 16:** Quando o prazo de vigência do anúncio terminar, você receberá um aviso para autorizar a doação. Para isso, acesse o sistema, abra o menu no canto superior direito da tela e clique em “Autorizar Doação”. Se nenhum órgão manifestar interesse, você não precisará realizar esse passo.
 
 ![Figura 13 - Menu Autorizar Publicação](Imagens/Figura13.bmp)
 
-## ETAPA 4 - Visualização dos interessados:
+## ETAPA 4 - Visualização dos interessados
 
 **Passo 17:** Acesse o menu “Anúncios” para verificar quantos órgãos ou entidades manifestaram interesse na doação.
 
@@ -115,9 +115,10 @@ Para cada anúncio você pode incluir:
 
 **Passo 19:** O sistema organiza a lista de interessados de acordo com a ordem em que manifestaram interesse. Assim, o órgão ou a entidade que manifestar interesse primeiro ficará no topo da lista.
 
-Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
+!!! warning "Atenção"
+    Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
 
-## ETAPA 5 - Escolha do donatário:
+## ETAPA 5 - Escolha do donatário
 
 **Passo 20:** Se houver mais de um interessado, decida quem vai receber a doação. Nesta etapa você pode:
 
@@ -126,7 +127,7 @@ Se você tiver indicado um donatário específico, ele ficará no topo da lista,
 * incluir ou não o donatário que especificou quando fez o cadastro da doação
 
 !!! warning "Atenção"
-    **Atenção:** você não é obrigado a dividir a doação entre os interessados.
+    Você não é obrigado a dividir a doação entre os interessados.
 
 ![Figura 16 - Escolha dos destinatários](Imagens/Figura16.bmp)
 
@@ -139,7 +140,7 @@ Se você tiver indicado um donatário específico, ele ficará no topo da lista,
 
 ![Figura 18 - Justificativa de escolha dos destinatários](Imagens/Figura18.bmp)
 
-**Passo 22:** O sistema controla a quantidade de bens e serviços que ainda estão disponíveis para doação. Ao autorizar a doação, você receberá alertas que consideram a quantidade anunciada e o saldo disponível após cada parcela doada.
+**Passo 22:** O sistema controla a quantidade de bens e serviços que ainda estão disponíveis para doação. Ao autorizar a doação, você receberá alertas sobre a quantidade de itens anunciados e o saldo disponível após cada parcela doada.
 
 ![Figura 19 - Autorização da doação](Imagens/Figura19.bmp)
 
@@ -171,7 +172,7 @@ O processo no CirculaGov está concluído. A partir desse momento, cabe ao doado
 
 ## ETAPA 8 - Inativação da Doação
 
-**Passo 26:** Você pode cancelar a doação após publicar o anúncio, desde que ele ainda esteja disponível. Para isso, acesse o menu “Meus Anúncios”.
+**Passo 26:** Você pode deixar o anúncio inativo após publicá-lo, desde que ele ainda esteja disponível. Para isso, acesse o menu “Meus Anúncios”.
 
 ![Figura 24 - Menu “Meus Anúncios”](Imagens/Figura24.bmp)
 
@@ -191,6 +192,7 @@ Você também pode acessar o próprio anúncio e clicar na opção “Inativar�
 
 ![Figura 28 - Confirmação de sucesso na inativação de anúncio](Imagens/Figura28.bmp)
 
+<br>
 <div style="text-align: right; margin: 10px 0;">
   <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
     🖨️ Imprimir ou baixar esta página
