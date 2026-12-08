@@ -11,7 +11,7 @@
 
 # AUTORIZAÇÃO E ESCOLHA DO DONATÁRIO
 
-## ETAPA 3 - Autorização da publicação:
+## ETAPA 3 - Autorização da publicação
 
 **Passo 14:** Se houver um donatário específico, ou seja, se for apontado um órgão ou entidade específico para receber a doação, um representante deverá autorizar a publicação do anúncio. Caso contrário, a autorização deve ser feita pela Secretaria de Gestão e Inovação (Seges) do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).
 
