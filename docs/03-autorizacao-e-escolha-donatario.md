@@ -20,7 +20,7 @@
 **Passo 15:** Assim que autorizarem a publicação, o anúncio ficará disponível para que órgãos ou entidades registrem interesse no bem ou serviço anunciado.
 
 !!! warning "Atenção"
-    **Atenção:** qualquer órgão ou entidade pode manifestar interesse em receber um bem ou serviço, não apenas aquele que foi indicado como donatário. Depois, cabe ao doador decidir a quem doar.
+    Qualquer órgão ou entidade pode manifestar interesse em receber um bem ou serviço, não apenas aquele que foi indicado como donatário. Depois, cabe ao doador decidir a quem doar.
 
 **Passo 16:** Quando o prazo de vigência do anúncio terminar, você receberá um aviso para autorizar a doação. Para isso, acesse o sistema, abra o menu no canto superior direito da tela e clique em “Autorizar Doação”. Se nenhum órgão manifestar interesse, você não precisará realizar esse passo.
 
@@ -38,7 +38,8 @@
 
 **Passo 19:** O sistema organiza a lista de interessados de acordo com a ordem em que manifestaram interesse. Assim, o órgão ou a entidade que manifestar interesse primeiro ficará no topo da lista.
 
-Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
+!!! warning "Atenção"
+    Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
 
 ## ETAPA 5 - Escolha do donatário
 
@@ -49,7 +50,7 @@ Se você tiver indicado um donatário específico, ele ficará no topo da lista,
 * incluir ou não o donatário que especificou quando fez o cadastro da doação
 
 !!! warning "Atenção"
-    **Atenção:** você não é obrigado a dividir a doação entre os interessados.
+    Você não é obrigado a dividir a doação entre os interessados.
 
 ![Figura 16 - Escolha dos destinatários](Imagens/Figura16.bmp)
 
@@ -62,7 +63,7 @@ Se você tiver indicado um donatário específico, ele ficará no topo da lista,
 
 ![Figura 18 - Justificativa de escolha dos destinatários](Imagens/Figura18.bmp)
 
-**Passo 22:** O sistema controla a quantidade de bens e serviços que ainda estão disponíveis para doação. Ao autorizar a doação, você receberá alertas que consideram a quantidade anunciada e o saldo disponível após cada parcela doada.
+**Passo 22:** O sistema controla a quantidade de bens e serviços que ainda estão disponíveis para doação. Ao autorizar a doação, você receberá alertas sobre a quantidade de itens anunciados e o saldo disponível após cada parcela doada.
 
 ![Figura 19 - Autorização da doação](Imagens/Figura19.bmp)
 
