@@ -29,7 +29,7 @@ O processo no CirculaGov está concluído. A partir desse momento, cabe ao doado
 
 ## ETAPA 8 - Inativação da Doação
 
-**Passo 26:** Você pode cancelar a doação após publicar o anúncio, desde que ele ainda esteja disponível. Para isso, acesse o menu “Meus Anúncios”.
+**Passo 26:** Você pode deixar o anúncio inativo após publicá-lo, desde que ele ainda esteja disponível. Para isso, acesse o menu “Meus Anúncios”.
 
 ![Figura 24 - Menu “Meus Anúncios”](Imagens/Figura24.bmp)
 
