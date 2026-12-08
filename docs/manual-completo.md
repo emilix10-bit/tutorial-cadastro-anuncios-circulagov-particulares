@@ -9,222 +9,188 @@
   </button>
 </div>
 
-<p style="font-weight: bold; color: #d9534f; margin-top: -5px; margin-bottom: 20px;">PÚBLICO-ALVO: FORNECEDORES</p>
+<p style="font-weight: bold; color: #d9534f; margin-top: -5px; margin-bottom: 20px;">PÚBLICO-ALVO: PESSOAS FÍSICAS E JURÍDICAS (DOADORES)</p>
 
-# Como participar de uma convocação de remanescentes no Compras.gov.br
+# Cadastro de anúncios no CirculaGov
 
-Utilize o sistema Compras.gov.br para participar de uma convocação de remanescentes em processos de contratação. Após a homologação de um processo do qual você participou e não venceu, é possível participar de convocações de remanescentes iniciadas pelo órgão contratante.
+Este tutorial orienta pessoas físicas e jurídicas que desejam doar bens ou serviços à administração pública por meio do CirculaGov (circulagov.sistema.gov.br).
 
-<br>
-
-# ACESSANDO UMA CONTRATAÇÃO HOMOLOGADA
-
-**Passo 1:** Acesse o [Portal de Compras do Governo Federal](https://www.gov.br/compras/pt-br) e clique em “Acesso ao Sistema”. 
-
-![Tela 01](Imagens/tela01-acesso-ao-sistema.png)
-
-**Passo 2:** Escolha o perfil **Fornecedor Nacional** e clique em “Entrar com Gov.br”.
-
-![Tela 02](Imagens/tela02-acesso-fornecedor-nacional.png)
-
-Ou selecione o perfil **Fornecedor Estrangeiro** e utilize suas credenciais para acessar o sistema.
-
-![Tela 03](Imagens/tela03-acesso-fornecedor-estrangeiro.png)
-
-**Passo 3:** No menu “Compras”, acesse a opção “Licitação e dispensas (novo)”.
-
-![Tela 04](Imagens/tela04-acesso-a-area-do-fornecedor.png)
-
-**Passo 4:** Você poderá acessar uma convocação de remanescentes nas notificações do sistema (na lateral direita) (tela 05)
-
-![Tela 05](Imagens/tela05-acesso-pela-area-de-notificacoes.png)
-
-ou usando a pesquisa na aba “Todas as Compras”, procurando pelo número da contratação desejada.
-
-![Tela 06](Imagens/tela06-acesso-pela-area-de-pesquisa.png)
-
-**Passo 5:** Acesse a contratação clicando na opção “Acompanhar compra”.
-
-![Tela 07](Imagens/tela07-acompanhar-contratacao.png)
-
-**Passo 6:** Acesse a linha do tempo da contratação em **Remanescentes**.
-
-![Tela 08](Imagens/tela08-linha-do-tempo-remanescentes.png)
+Para cadastrar um anúncio no CirculaGov, pessoas físicas ou representantes de pessoas jurídicas devem acessar o sistema com a conta gov.br.
 
 <br>
 
-# MANIFESTANDO INTERESSE EM PARTICIPAR DE UMA CONVOCAÇÃO DE REMANESCENTES
+# ACESSANDO O CIRCULAGOV
 
-A convocação de remanescentes acontecerá em duas etapas sucessivas:
+## ETAPA 1 - Cadastro do doador:
 
-* Aceite, para assumir o contrato pelo mesmo preço do licitante vencedor do processo licitatório;
-* Caso a primeira etapa não tenha sucesso, será aberta a possibilidade de aceite para assumir o contrato após negociação de valor, incluindo a possibilidade de manter a proposta original do licitante interessado.
+**Passo 1:** Acesse o CirculaGov (circulagov.sistema.gov.br), clique no botão “Entrar”, no canto superior direito da tela, e selecione a opção “Sou um usuário privado”. Em seguida, clique em “Entrar com gov.br”.
 
-**Passo 1:** Para formalizar sua intenção de participar em uma convocação de remanescentes, selecione o item em que deseja atuar e clique em “Operar item”.
+![Figura 1 - Tela inicial](Imagens/Figura01.bmp)
 
-![Tela 09](./Imagens/tela09-operar-item.png)
+![Figura 2 - Tela de acesso de usuário privado](Imagens/Figura02.bmp)
 
-**Passo 2:** Leia as informações sobre o item, pois os valores podem ser atualizados.
+**Passo 2:** O sistema vai direcionar você para a página de acesso do gov.br.
 
-![Tela 10](./Imagens/tela10-informacoes-do-item.png)
+![Figura 3 - Área de login Gov.br](Imagens/Figura03.bmp)
 
-**Passo 3:** No campo “Proposta”, será solicitada a manifestação interesse em participar da convocação de remanescentes na condição atual.
+**Passo 3:** Uma das opções de acesso é usar o CPF e a senha cadastrados no gov.br. No caso de pessoa jurídica, informe o CPF do sócio responsável pelo processo de doação.
 
-![Tela 11](./Imagens/tela11-aceitar-preco-do-vencedor.png)
+**Passo 4:** Outra opção é usar o certificado digital. Para isso, clique em “Seu certificado digital” e selecione o certificado, que já precisa estar instalado e conectado ao computador para que esse tipo de entrada no sistema funcione.
+
+**Passo 5:** Após o login no gov.br, o sistema vai direcionar você de volta à página do CirculaGov.
+
+**Passo 6:** No CirculaGov, clique no botão “Quero doar”, no menu superior.
+
+![Figura 4 - Página Inicial após login](Imagens/Figura04.bmp)
+
+**Passo 7:** Na aba “Quero doar”, indique se o doador é pessoa física ou jurídica. Preencha os demais campos de identificação e clique em “Próximo”.
+
+![Figura 5 - Tela de acesso para pessoa física ou jurídica](Imagens/Figura05.bmp)
 
 <br>
 
-# CONVOCAÇÃO DE CONTRATAÇÃO DE REMANESCENTES PELAS CONDIÇÕES DO VENCEDOR
+# CADASTRO DA DOAÇÃO
 
-O processo de convocação de remanescentes começa pela oportunidade de assumir o contrato nas mesmas condições do fornecedor. Para manifestar se aceita ou assumir o contrato pelas condições do vencedor, siga as instruções abaixo:
+## ETAPA 2 - Cadastro da doação:
 
-**Passo 01:** No cabeçalho do campo proposta, será indicado o prazo para manifestação de interesse de fornecer pelas condições do vencedor. Revise as informações sobre as condições da contratação e selecione a opção desejada.
+**Passo 8:** Preencha os dados da doação. Especifique o bem ou serviço que deseja doar, o tipo de material e a categoria de material ou serviço.
 
-![Tela 11](./Imagens/tela11-aceitar-preco-do-vencedor.png)
+![Figura 6 - Tela de cadastro da doação](Imagens/Figura06.bmp)
 
-Confirme sua opção
-
-![Tela 12](./Imagens/tela12-confirmar-opcao.png)
-
-**Passo 02:** Durante o prazo de manifestação indicado, você poderá alterar sua opção. Selecione a nova opção.
-
-![Tela 13](./Imagens/tela13-alterar-opcao.png)
-
-Confirme.
-
-![Tela 14](./Imagens/tela14-confirmar-alteracao.png)
-
-Quando o prazo do processo finalizar para todos os fornecedores que participaram do processo se manifestarem, o agente de contratação partirá para a etapa de habilitação e julgamento dessa convocação de remanescentes. 
-
-**Passo 03:** Acesse o item em convocação de remanescentes selecionando a opção “Operar item”.
-
-![Tela 15](./Imagens/tela15-solicitacao-de-envio-de-documentacao.png)
-
-Para visualizar quais documentos foram solicitados, acesse a seção “Anexos”.
-
-![Tela 16](./Imagens/tela16-upload-de-anexo.png)
-
-Leia a justificativa e o conteúdo da solicitação e encaminhe os documentos necessários. Para isso, leia os avisos de sistema e declare ciência.
-
-![Tela 17](./Imagens/tela17-encerrar-envio-de-anexo.png)
-
-Anexe todos os arquivos clicando no local indicado ou arrastando os arquivos para essa área. Finalize o carregamento de todos os documentos e clique em “Encerrar envio de anexos”.
-
-![Tela 18](./Imagens/tela18-encerrar-envios-de-anexos.png)
-
-**Passo 04:** Para visualizar e responder as mensagens encaminhadas pelo agente de contratação responsável, selecione a seção “Chat”.
-
-![Tela 19](./Imagens/tela19-chat.png)
-
-Essa área serve para comunicação entre as partes, caso haja dúvidas sobre o processo. Preencha a mensagem desejada e clique em “Enviar” para encaminhá-la ao agente de contratação.
-
-![Tela 20](./Imagens/tela20-mensagens.png)
-
-**Passo 05:** Caso a documentação da proposta de fornecimento não atenda aos requisitos de edital, o fornecedor será desclassificado. Assim, ficará na tela a indicação “Classificação na convocação de remanescente: Desclassificado”.
-
-![Tela 21](./Imagens/tela21-fornecedor-desclassificado.png)
-
-O fornecedor não estará apto a participar novamente desta convocação de remanescente enquanto o status de “Desclassificado” persistir.
+**Passo 9:** Ainda na tela de identificação da doação, informe o valor de mercado do bem ou serviço, a data-limite para a manifestação de interesse e os dados de contato do responsável pela doação. Informe também se a doação possui ônus ou encargos para o donatário (quem vai receber a doação). Caso a doação se destine a um órgão específico, marque “Sim” na opção “Possui Donatário”.
 
 !!! warning "Atenção"
-    Recursos referentes à desclassificação deverão ser encaminhados diretamente ao órgão contratante.
+    **Atenção:** essa informação sobre o destinatário específico é muito importante!
 
+![Figura 7 - Tela de cadastro do responsável pela doação](Imagens/Figura07.bmp)
 
-**Passo 06:** Caso a documentação de habilitação não atenda aos requisitos de edital, o fornecedor será inabilitado. Assim, ficará na tela a indicação “Classificação na convocação de remanescente: Inabilitado”.
+**Passo 10:** Se a doação for destinada a um donatário específico, indique o órgão ou a entidade a quem você deseja doar na aba “Donatário”. Nessa aba, você também pode deixar uma mensagem para o donatário. Se não houver um destinatário específico, o sistema vai direcionar você para a aba “Fotos e Anexos”.
 
-![Tela 22](./Imagens/tela22-fornecedor-inabilitado.png)
+![Figura 8 - Tela de cadastro do donatário](Imagens/Figura08.bmp)
 
-O fornecedor não estará apto a participar novamente desta convocação de remanescente enquanto o status de “Inabilitado” persistir.
+**Passo 11:** Na aba “Fotos e Anexos”, insira imagens do bem móvel a ser doado. Se a doação for de um serviço, adicione uma imagem que o represente. 
 
-!!! warning "Atenção"
-    Recursos referentes à desclassificação deverão ser encaminhados diretamente ao órgão contratante.
+Para cada anúncio você pode incluir:
 
-**Passo 07:** Caso toda a documentação apresentada esteja de acordo com as exigências de edital, o fornecedor será aceito para fornecimento de remanescente contratual. Assim, ficará na tela a indicação “Classificação na convocação de remanescente: Aceito e habilitado”.
+* até cinco imagens nos formatos JPEG, BMP ou PNG, com tamanho máximo de 3 MB cada;
+* até cinco arquivos PDF, com tamanho máximo de 30 MB cada.
 
-![Tela 23](./Imagens/tela23-fornecedor-aceito-e-habilitado.png)
+![Figura 9 - Guia Fotos e Anexos](Imagens/Figura09.bmp)
 
-**Passo 08:** Para a formalizar o processo, o agente de contratação encerrará a convocação de remanescentes. Assim, ficará na tela a indicação “Situação: Encerrada”.
+**Passo 12:** Após preencher as informações solicitadas em cada aba, o sistema vai apresentar um resumo das informações para você conferi-las. Se quiser corrigir ou alterar alguma informação, clique em “Voltar”.
 
-![Tela 24](./Imagens/tela24-convocacao-encerrada.png)
+![Figura 10 - Guia Resumo da Doação](Imagens/Figura10.bmp)
+
+**Passo 13:** Após conferir os dados, assinale as declarações necessárias para publicar o anúncio e clique no botão “Enviar para autorização”.
+
+![Figura 11 - Tela de envio para autorização da publicação](Imagens/Figura11.bmp)
 
 <br>
 
-# CONVOCAÇÃO POR NEGOCIAÇÃO DE PREÇOS
+# AUTORIZAÇÃO E ESCOLHA DO DONATÁRIO
 
-Caso a primeira etapa não tenha sucesso, será aberta a possibilidade de aceite para assumir o contrato após negociação de valor, incluindo a possibilidade de manter a proposta original do licitante interessado.
+## ETAPA 3 - Autorização da publicação:
 
-**Passo 01:** Acesse a contratação com status “Em convocação para negociação”, selecionando o ícone “Operar item”. 
+**Passo 14:** Se houver um donatário específico, ou seja, se for apontado um órgão ou entidade específico para receber a doação, um representante deverá autorizar a publicação do anúncio. Caso contrário, a autorização deve ser feita pela Secretaria de Gestão e Inovação (Seges) do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).
 
-![Tela 25](./Imagens/tela25-negociacao-de-precos.png)
+![Figura 12 - Menu Autorizar Publicação](Imagens/Figura12.bmp)
 
-**Passo 02:** No cabeçalho do campo proposta, será indicado o prazo para manifestar interesse para negociar. Revise as informações sobre as condições da contratação e selecione a opção desejada.
-
-![Tela 27](./Imagens/tela27-aceitar-negociacao.png)
-
-Confirme sua opção.
-
-![Tela 28](./Imagens/tela28-confirmar-aceite.png)
-
-**Passo 03:** Durante o prazo de manifestação indicado, você poderá alterar sua opção. Selecione a nova opção
-
-![Tela 29](./Imagens/tela29-alterar-opcao.png)
-
-E confirme a opção.
-
-![Tela 30](./Imagens/tela30-confirmar-alteracao.png)
-
-**Passo 04:** Depois que terminar o prazo para manifestação de todos os fornecedores que participaram do processo, o agente de contratação fará a negociação com o fornecedor mais bem classificado no processo. 
-
-Retorne ao item em convocação acessando a opção “Operar item”.
-
-![Tela 31](./Imagens/tela31-negociacao-iniciada.png)
-
-Acesse a seção “Proposta” para visualizar os detalhes da negociação.
-
-![Tela 32](./Imagens/tela32-negociacao-de-preco.png)
-
-O valor proposto pela administração aparecerá indicado no campo “Valor sugerido”. Você poderá “Desistir de participar pelo valor negociado”, “Confirmar o valor negociado”, ou fazer uma contraproposta.
-
-**Passo 05:** Caso não deseje prosseguir no processo, seleciona “Desistir de participar pelo valor negociado”.
-
-![Tela 33](./Imagens/tela33-opcoes-de-acao.png)
-
-Preencha o campo de justificativa e confirme.
-
-![Tela 34](./Imagens/tela34-desistir-da-negociacao.png)
+**Passo 15:** Assim que autorizarem a publicação, o anúncio ficará disponível para que órgãos ou entidades registrem interesse no bem ou serviço anunciado.
 
 !!! warning "Atenção"
-    Essa opção não poderá ser desfeita por você, apenas pelo agente de contratação/pregoeiro
+    **Atenção:** qualquer órgão ou entidade pode manifestar interesse em receber um bem ou serviço, não apenas aquele que foi indicado como donatário. Depois, cabe ao doador decidir a quem doar.
 
-**Passo 06:** Caso deseje aceitar o valor proposto pela Administração, preencha o campo “Valor negociado (unitário)” com o valor proposto pelo agente de contratação/pregoeiro e confirme a opção.
+**Passo 16:** Quando o prazo de vigência do anúncio terminar, você receberá um aviso para autorizar a doação. Para isso, acesse o sistema, abra o menu no canto superior direito da tela e clique em “Autorizar Doação”. Se nenhum órgão manifestar interesse, você não precisará realizar esse passo.
 
-![Tela 35](./Imagens/tela35-aceitar-preco-da-adm.png)
+![Figura 13 - Menu Autorizar Publicação](Imagens/Figura13.bmp)
 
-**Passo 07:** Caso deseje fazer uma contraproposta, preencha o campo “Valor negociado (unitário)” com o novo valor proposto e confirma e opção.
+## ETAPA 4 - Visualização dos interessados:
 
-![Tela 36](./Imagens/tela36-contraproposta.png)
+**Passo 17:** Acesse o menu “Anúncios” para verificar quantos órgãos ou entidades manifestaram interesse na doação.
 
-O agente de contratação poderá aceitar sua contraproposta ou iniciar uma nova negociação. Repita esse processo até que cheguem a uma negociação final.
+![Figura 14 - Anúncios da unidade](Imagens/Figura14.bmp)
 
-![Tela 37](./Imagens/tela37-contraproposta-enviada.png)
+**Passo 18:** Clique no anúncio para saber quais órgãos ou entidades têm interesse em receber o bem ou serviço.
 
-!!! note "Nota"
-    Para envio de documentos solicitados para habilitação e julgamento, siga o passo 3 da seção **[Convocação de contratação de remanescentes pelas condições do vencedor](03-condicoes-vencedor.md)**.
+![Figura 15 - Detalhamento do anúncio](Imagens/Figura15.bmp)
 
-    Para envio de mensagens, siga o passo 4 da seção **[Convocação de contratação de remanescentes pelas condições do vencedor](03-condicoes-vencedor.md)**.
+**Passo 19:** O sistema organiza a lista de interessados de acordo com a ordem em que manifestaram interesse. Assim, o órgão ou a entidade que manifestar interesse primeiro ficará no topo da lista.
 
-    Caso o fornecedor seja desclassificado, leia as informações constantes no passo 5 da seção **[Convocação de contratação de remanescentes pelas condições do vencedor](03-condicoes-vencedor.md)**.
+Se você tiver indicado um donatário específico, ele ficará no topo da lista, independentemente de quando manifestou interesse.
 
-    Caso o fornecedor seja inabilitado, leia as informações constantes no passo 6 da seção **[Convocação de contratação de remanescentes pelas condições do vencedor](03-condicoes-vencedor.md)**.
+## ETAPA 5 - Escolha do donatário:
 
+**Passo 20:** Se houver mais de um interessado, decida quem vai receber a doação. Nesta etapa você pode:
 
-**Passo 08:** Caso toda a documentação apresentada esteja de acordo com as exigências de edital, o fornecedor será aceito para fornecimento de remanescente contratual. Com isso, ficará na tela a indicação “Classificação na convocação de remanescente: Aceito e habilitado”.
+* doar apenas para o donatário que indicou ou para outro donatário (neste caso, é necessário justificar essa escolha)
+* dividir a quantidade de bens ou serviços entre os interessados
+* incluir ou não o donatário que especificou quando fez o cadastro da doação
 
-![Tela 38](./Imagens/tela38-aceito-e-habilitado.png)
+!!! warning "Atenção"
+    **Atenção:** você não é obrigado a dividir a doação entre os interessados.
 
-**Passo 09:** Para a formalização do processo, o agente de contratação deve encerrar a convocação de remanescentes. Com isso, ficará na tela a indicação “Situação: Encerrada”.
+![Figura 16 - Escolha dos destinatários](Imagens/Figura16.bmp)
 
-![Tela 39](./Imagens/tela39-remanescente-encerrado.png)
+**Passo 21:** Ao definir as quantidades que deseja doar, o sistema vai apresentar uma mensagem de confirmação.
+
+![Figura 17 - Escolha dos destinatários](Imagens/Figura17.bmp)
+
+!!! warning "Atenção"
+    **Atenção:** se você decidir não seguir a ordem da lista de interessados (primeiro os donatários indicados, se houver, e depois os demais, na ordem em que manifestaram interesse), deverá justificar sua escolha.
+
+![Figura 18 - Justificativa de escolha dos destinatários](Imagens/Figura18.bmp)
+
+**Passo 22:** O sistema controla a quantidade de bens e serviços que ainda estão disponíveis para doação. Ao autorizar a doação, você receberá alertas que consideram a quantidade anunciada e o saldo disponível após cada parcela doada.
+
+![Figura 19 - Autorização da doação](Imagens/Figura19.bmp)
+
+![Figura 20 - Finalização da autorização da doação](Imagens/Figura20.bmp)
+
+**Passo 23:** Ao terminar o processo de autorizar a doação, o sistema vai apresentar uma mensagem para confirmar que você concluiu essa ação com sucesso.
+
+![Figura 21 - Confirmação da autorização realizada](Imagens/Figura21.bmp)
+
+<br>
+
+# CONCLUSÃO, CONSULTA E INATIVAÇÃO
+
+## ETAPA 6 - Conclusão da Doação
+
+**Passo 24:** Depois que você autorizar a doação, o donatário deverá confirmar, no sistema, que tem interesse em receber o bem ou serviço. 
+
+Assim que ele confirmar o interesse, o sistema vai apresentar a situação “Doação Aprovada”. 
+
+O processo no CirculaGov está concluído. A partir desse momento, cabe ao doador e ao donatário realizar as ações logísticas e contratuais necessárias para formalizar a doação.
+
+![Figura 22 - Doação aprovada](Imagens/Figura22.bmp)
+
+## ETAPA 7 - Consultar detalhes da doação
+
+**Passo 25:** Clique no anúncio da doação aprovada para consultar e conferir os detalhes da doação.
+
+![Figura 23 - Detalhes da doação aprovada](Imagens/Figura23.bmp)
+
+## ETAPA 8 - Inativação da Doação
+
+**Passo 26:** Você pode cancelar a doação após publicar o anúncio, desde que ele ainda esteja disponível. Para isso, acesse o menu “Meus Anúncios”.
+
+![Figura 24 - Menu “Meus Anúncios”](Imagens/Figura24.bmp)
+
+**Passo 27:** Localize o anúncio e clique no ícone “Inativar anúncio”.
+
+![Figura 25 - Selecionando anúncio para inativar](Imagens/Figura25.bmp)
+
+Você também pode acessar o próprio anúncio e clicar na opção “Inativar”.
+
+![Figura 26 - Inativando anúncio](Imagens/Figura26.bmp)
+
+**Passo 28:** Ao clicar em “Inativar”, o sistema vai apresentar uma mensagem para que você confirme se deseja inativar o anúncio.
+
+![Figura 27 - Confirmação de inativação de anúncio](Imagens/Figura27.bmp)
+
+**Passo 29:** Após você confirmar, o sistema vai informar que inativou o anúncio com sucesso.
+
+![Figura 28 - Confirmação de sucesso na inativação de anúncio](Imagens/Figura28.bmp)
 
 <div style="text-align: right; margin: 10px 0;">
   <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
