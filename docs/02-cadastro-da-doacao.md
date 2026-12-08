@@ -20,7 +20,7 @@
 **Passo 9:** Ainda na tela de identificação da doação, informe o valor de mercado do bem ou serviço, a data-limite para a manifestação de interesse e os dados de contato do responsável pela doação. Informe também se a doação possui ônus ou encargos para o donatário (quem vai receber a doação). Caso a doação se destine a um órgão específico, marque “Sim” na opção “Possui Donatário”.
 
 !!! warning "Atenção"
-    **Atenção:** essa informação sobre o destinatário específico é muito importante!
+    Essa informação sobre o donatário específico é muito importante!
 
 ![Figura 7 - Tela de cadastro do responsável pela doação](Imagens/Figura07.bmp)
 
