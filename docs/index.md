@@ -31,6 +31,16 @@ Você pode acessar as etapas específicas que quer consultar ou ver o manual com
 
 * **Página única:**
   * [Todo o material em uma tela](manual-completo.md)
+ 
+
+Para mais informações sobre o sistema, acesse o [Portal CirculaGov](gov.br/circulagov): gov.br/circulagov.
+
+Em caso de dúvidas ou sugestões, entre em contato pelos canais de atendimento:
+
+* Telefone: 0800 978 9001
+* Portal de Atendimento: https://portaldeservicos.gestao.gov.br
+* Horário de Suporte: Segunda a sexta-feira, das 7h às 20h.
+
 
 <div style="text-align: right; margin: 20px 0;">
   <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
