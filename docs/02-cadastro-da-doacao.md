@@ -41,7 +41,7 @@ Para cada anúncio você pode incluir:
 
 ![Figura 10 - Guia Resumo da Doação](Imagens/Figura10.bmp)
 
-**Passo 13:** Após conferir os dados, assinale as declarações necessárias para publicar o anúncio e clique no botão “Enviar para autorização”.
+**Passo 13:** Após conferir os dados, assinale as declarações necessárias para publicar o anúncio e clique no botão “Enviar para autorização de publicação”.
 
 ![Figura 11 - Tela de envio para autorização da publicação](Imagens/Figura11.bmp)
 
