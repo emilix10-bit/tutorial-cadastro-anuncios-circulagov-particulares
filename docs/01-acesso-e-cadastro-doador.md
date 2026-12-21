@@ -33,7 +33,7 @@
 
 ![Figura 4 - Página Inicial após login](Imagens/Figura04.bmp)
 
-**Passo 7:** Na aba “Quero doar”, indique se o doador é pessoa física ou jurídica. Preencha os demais campos de identificação e clique em “Próximo”.
+**Passo 7:** Indique se o doador é pessoa física ou jurídica. Preencha os demais campos de identificação e clique em “Próximo”.
 
 ![Figura 5 - Tela de acesso para pessoa física ou jurídica](Imagens/Figura05.bmp)
 
