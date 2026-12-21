@@ -67,8 +67,6 @@
 
 ![Figura 19 - Autorização da doação](Imagens/Figura19.bmp)
 
-![Figura 20 - Finalização da autorização da doação](Imagens/Figura20.bmp)
-
 **Passo 23:** Ao terminar o processo de autorizar a doação, o sistema vai apresentar uma mensagem para confirmar que você concluiu essa ação com sucesso.
 
 ![Figura 21 - Confirmação da autorização realizada](Imagens/Figura21.bmp)
