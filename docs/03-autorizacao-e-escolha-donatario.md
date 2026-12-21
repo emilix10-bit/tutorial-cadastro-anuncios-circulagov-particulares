@@ -30,7 +30,7 @@
 
 **Passo 17:** Acesse o menu “Anúncios” para verificar quantos órgãos ou entidades manifestaram interesse na doação.
 
-![Figura 14 - Anúncios da unidade](Imagens/Figura14.bmp)
+![Figura 14 - Anúncios da unidade](Imagens/Figura4.bmp)
 
 **Passo 18:** Clique no anúncio para saber quais órgãos ou entidades têm interesse em receber o bem ou serviço.
 
